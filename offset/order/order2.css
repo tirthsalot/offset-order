@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    text-align: center;
+}
+
+.col-md-2{
+    height: 420px;
+    width: 350PX;
+    margin-left: 20PX;
+    margin-right: 50PX;
+    padding-left: 50PX;
+}
+
+.accordion1{
+    background-color: rgb(34, 71, 54);
+}
+
+.accordion2{
+    background-color: rgb(159, 131, 201);
+}
+
+.accordion3{
+    background-color: rgb(42, 52, 56);
+}
+
+.accordion4{
+    background-color: rgb(153, 9, 9);
+}
+
+.accordion5{
+    background-color: rgb(124, 61, 74);
+}

@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+   text-align: center;
+}
+
+.col-md-1{
+    height: 200px;
+    width: 200px;
+}
+
+.accordion1{
+    background-color: rgb(130, 224, 6);
+}
+
+.accordion2{
+    background-color: rgb(18, 216, 223);
+}
+
+.accordion3{
+    background-color: rgb(113, 9, 233);
+}
+
+.accordion4{
+    background-color: rgb(235, 7, 7);
+}
+
+.accordion5{
+    background-color: rgb(21, 207, 61);
+}
+
+.accordion6{
+    background-color: rgb(98, 10, 240);
+}
+.accordion7{
+    background-color: rgb(240, 11, 152);
+}
+
+.accordion8{
+    background-color: rgb(55, 240, 209);
+}
+.accordion9{
+    background-color:   rgb(17, 110, 233);
+}
+
+.accordion10{
+    background-color: rgb(34, 240, 15);
+}
+.accordion11{
+    background-color: rgb(235, 39, 153);
+}

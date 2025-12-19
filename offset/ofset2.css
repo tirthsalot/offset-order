@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    /* border: 1px solid #a39191; */
+    text-align: center;
+    
+}
+
+.col-md-4{
+    height: 380px;
+    width: 800px;
+    
+}
+
+.col-md-2{
+    height: 300px;
+    
+    margin-top: 20px;
+}
+
+.accordion-1{
+    background-color: rgb(10, 185, 243);
+    
+}
+
+.accordion-2{
+    background-color: rgb(216, 11, 42);
+
+}
+
+.active-1{
+    background-color: rgb(19, 156, 241);
+}
+
+.active-2{
+    background-color: rgba(49, 94, 49, 0.534);
+}   
+.active-3{
+    background-color: rgba(26, 12, 224, 0.568);
+}
